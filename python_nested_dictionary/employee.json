@@ -1,0 +1,11 @@
+{
+    "employee": {
+        "name": "Gowthami",
+        "department": "Python",
+        "skills": [
+            "Python",
+            "SQL",
+            "FastAPI"
+        ]
+    }
+}

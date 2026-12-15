@@ -1,0 +1,4 @@
+#-----------Set Comprehension---------
+numbers=[1,2,3,3,4,5,5]
+squares={number * number for number in numbers}
+print(squares)
